@@ -1,0 +1,2 @@
+# Keep LF endings so the setup script runs on Linux even when committed from Windows.
+* text=auto eol=lf

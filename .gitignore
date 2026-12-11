@@ -1,0 +1,6 @@
+node_modules/
+# Wrangler's local state, including a cache of your Cloudflare account details
+.wrangler/
+.dev.vars*
+.env*
+dist/

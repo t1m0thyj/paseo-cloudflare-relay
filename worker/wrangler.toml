@@ -1,0 +1,26 @@
+name = "paseo-relay"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# Served at https://paseo-relay.<your-subdomain>.workers.dev
+workers_dev = true
+
+# If your network blocks *.workers.dev, use a domain on your Cloudflare account instead:
+# routes = [{ pattern = "relay.example.com", custom_domain = true }]
+
+[observability]
+enabled = true
+
+# Optional: restrict the relay to your own daemon(s). Set it after the first
+# deploy, once you know the ID (cat ~/.paseo/server-id on the VM):
+#   npx wrangler secret put ALLOWED_SERVER_IDS
+# Leave unset to allow any daemon.
+
+[[durable_objects.bindings]]
+name = "RELAY"
+class_name = "RelayDurableObject"
+
+# SQLite-backed Durable Objects: required on the Workers Free plan.
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RelayDurableObject"]
