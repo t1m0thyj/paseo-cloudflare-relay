@@ -46,12 +46,10 @@ end-to-end encrypted between the Paseo daemon and the app, so the relay can't re
 ## Before you start
 
 - **A Cloudflare account** (the free plan is enough) and Node.js 22+ on the machine you deploy from.
-- **A Linux server** with systemd (Ubuntu, Debian, RHEL and similar), `curl`, and `git`. It needs
-  outbound HTTPS to your Worker and to the npm registry, and to your agent's API (for Claude Code:
-  Anthropic, or Google Vertex AI if you use Claude through GCP).
+- **A Linux server** with systemd (Ubuntu, Debian, RHEL and similar), `curl`, and `git`, and
+  outbound HTTPS to your Worker and the npm registry.
 - **The Paseo app** on your phone (iOS or Android).
-- **At least one agent account:** a Claude plan that includes Claude Code, Claude via Vertex AI,
-  or an OpenAI/Codex account.
+- **A Claude Code or Codex account** (you only need one).
 - **Permission.** If the server belongs to your employer, check with IT before tunnelling out of
   their network. That's on you, not on this repo.
 
