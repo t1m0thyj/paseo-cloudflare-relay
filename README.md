@@ -60,7 +60,7 @@ end-to-end encrypted between the Paseo daemon and the app, so the relay can't re
 On your laptop:
 
 ```bash
-git clone https://github.com/<you>/paseo-cloudflare-relay.git
+git clone https://github.com/t1m0thyj/paseo-cloudflare-relay.git
 cd paseo-cloudflare-relay/worker
 npm install
 npx wrangler login
@@ -85,8 +85,8 @@ hostname and deploy again.
 Get `server/setup.sh` onto the server. It's the only file the server needs. Any of these works:
 
 ```bash
-git clone https://github.com/<you>/paseo-cloudflare-relay.git            # if the server can reach GitHub
-curl -fsSLO https://raw.githubusercontent.com/<you>/paseo-cloudflare-relay/main/server/setup.sh
+git clone https://github.com/t1m0thyj/paseo-cloudflare-relay.git            # if the server can reach GitHub
+curl -fsSLO https://raw.githubusercontent.com/t1m0thyj/paseo-cloudflare-relay/main/server/setup.sh
 gcloud compute scp server/setup.sh <vm-name>:~                           # copy from your laptop
 ```
 
